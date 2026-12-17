@@ -1,4 +1,4 @@
-﻿---
+---
 - name: tokyo01
   title: "東京Ruby会議01"
   start_on: 2008-08-21
@@ -566,6 +566,11 @@
   start_on: 2026-11-21
   end_on: 2026-11-21
   external_url: https://regional.rubykaigi.org/sendai03/
+- name: ginza02
+  title: "ぎんざRuby会議02"
+  start_on: 2027-01-23
+  end_on: 2027-01-23
+  external_url: https://ginzarb.github.io/kaigi02/
 - name: okrk03
   title: "沖縄Ruby会議03"
   start_on: 2027-02-20
